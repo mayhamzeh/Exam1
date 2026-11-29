@@ -1312,3 +1312,18 @@ color: #4a5565;
         font-weight: 600!important;
 }
 
+.navbar-nav .nav-link::before {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background: var(--main-color);
+    transition: width .3s;
+}
+
+.navbar-nav .nav-link.active::before,
+.navbar-nav .nav-link.show::before {
+    width: 100%;
+}
