@@ -343,13 +343,11 @@ textarea::placeholder {
 
 .form-control:focus,
 .form-select:focus {
-    color: var(--bs-body-color);
-    background-color: var(--bs-body-bg);
-    border-color: var(--main-color);
-    outline: 0;
-    box-shadow: 0 0 0 .10rem var(--main-color);
+    outline: 2px solid var(--main-color);
+    outline-offset: 3px;
+    border: 1px solid var(--main-color);
+    box-shadow: none;
 }
-
 .fs-btn {
     font-size: 18px;
     font-weight: 600;
