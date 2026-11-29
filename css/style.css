@@ -1325,3 +1325,7 @@ color: #4a5565;
 .navbar-nav .nav-link.show::before {
     width: 100%;
 }
+
+.nav-link[aria-expanded="true"] svg {
+    fill: var(--main-color);
+}
